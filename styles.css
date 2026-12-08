@@ -1,0 +1,808 @@
+/* =================================================
+   OPEN DESIGN TEMPLATE - CSS
+   Based on public web design patterns analysis
+   All original copyrighted content replaced with generic placeholders
+   Free for modification and commercial use with proper attribution
+   ================================================= */
+
+/* CSS Variables - Customize freely */
+:root {
+  --primary-color: #2d5a27;
+  --secondary-color: #8b5a2b;
+  --accent-color: #d4a853;
+  --light-bg: #f9f6f2;
+  --white: #ffffff;
+  --dark-text: #333333;
+  --muted-text: #666666;
+  --border-color: #e0e0e0;
+}
+
+/* Reset & Base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.6;
+  color: var(--dark-text);
+  background-color: var(--white);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Merriweather', serif;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  line-height: 1.3;
+}
+
+p {
+  margin-bottom: 1.5rem;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* =================================================
+   NAVIGATION
+   ================================================= */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--white);
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  padding: 1rem 0;
+}
+
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo - generic placeholder, replace with your branding */
+.navbar .logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+.navbar .logo i {
+  color: var(--accent-color);
+}
+
+/* Nav links - standard structure, customize link text and URLs */
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: var(--dark-text);
+  font-weight: 600;
+  position: relative;
+}
+
+.nav-links a:hover {
+  color: var(--primary-color);
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--primary-color);
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.8rem;
+  border-radius: 4px;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background-color: #1e3d1a;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--primary-color);
+  border: 2px solid var(--primary-color);
+}
+
+.btn-secondary:hover {
+  background-color: var(--primary-color);
+  color: var(--white);
+}
+
+/* =================================================
+   HERO SECTION
+   ================================================= */
+
+.hero {
+  min-height: 100vh;
+  /* Background image - REPLACE with your own optimized hero image */
+  /* Original had: url('hero-bg.jpg') center/cover no-repeat */
+  background: var(--primary-color);
+  display: flex;
+  align-items: center;
+  padding-top: 80px;
+}
+
+.hero-content {
+  max-width: 800px;
+}
+
+/* Hero badge - customize text completely */
+.hero-badge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: var(--accent-color);
+  color: var(--primary-color);
+  border-radius: 4px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+/* Hero main heading - rewrite completely, do not keep original phrasing */
+.hero-content h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--white);
+  margin-bottom: 1rem;
+}
+
+/* Hero paragraph - rewrite completely */
+.hero-content p {
+  font-size: 1.25rem;
+  color: rgba(255,255,255,0.8);
+  margin-bottom: 2rem;
+}
+
+/* Hero CTA buttons */
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* =================================================
+   ABOUT SECTION
+   ================================================= */
+
+.about {
+  padding: 6rem 0;
+  background-color: var(--light-bg);
+}
+
+.about .section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+/* Section heading - customize, do not copy exact wording */
+.about .section-header h2 {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+}
+
+/* Section paragraph - rewrite completely */
+.about .section-header p {
+  color: var(--muted-text);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+/* About section text - customize freely */
+.about-text h3 {
+  font-size: 1.75rem;
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.about-text p {
+  color: var(--muted-text);
+  margin-bottom: 1.5rem;
+}
+
+/* Stats grid - numbers are generic placeholders */
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--primary-color);
+}
+
+/* =================================================
+   SERVICES SECTION
+   ================================================= */
+
+.services {
+  padding: 6rem 0;
+}
+
+.services .section-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+/* Services grid - customize service names and descriptions freely */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.service-card {
+  padding: 2rem;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+/* Service icon - use Font Awesome or your own, do not copy exact icons */
+.service-card .service-icon {
+  width: 60px;
+  height: 60px;
+  background-color: var(--light-bg);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.service-card .service-icon i {
+  font-size: 1.75rem;
+  color: var(--primary-color);
+}
+
+.service-card h3 {
+  margin-bottom: 0.75rem;
+}
+
+/* =================================================
+   PROJECTS / PORTFOLIO SECTION
+   ================================================= */
+
+.projects {
+  padding: 6rem 0;
+  background-color: var(--light-bg);
+}
+
+.projects .section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+/* Projects filter - generic structure, customize filter labels */
+.projects-filter {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.filter-btn {
+  padding: 0.5rem 1rem;
+  background: transparent;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-btn.active {
+  background-color: var(--primary-color);
+  color: var(--white);
+  border-color: var(--primary-color);
+}
+
+.filter-btn:hover:not(.active) {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.project-card {
+  background-color: var(--white);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* Project image - REPLACE all images, do not use original project screenshots */
+.project-card .project-image {
+  height: 250px;
+  background-color: var(--light-bg);
+}
+
+.project-card .project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Project info */
+.project-card .project-info {
+  padding: 1.5rem;
+}
+
+.project-card .project-info h3 {
+  margin-bottom: 0.25rem;
+}
+
+/* Project type label - customize */
+.project-card .project-type {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  background-color: var(--accent-color);
+  color: var(--primary-color);
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-top: 0.5rem;
+}
+
+/* =================================================
+   TESTIMONIALS SECTION
+   ================================================= */
+
+.testimonials {
+  padding: 6rem 0;
+}
+
+.testimonials .section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.testimonial-card {
+  padding: 2rem;
+  border-left: 4px solid var(--primary-color);
+  background-color: var(--light-bg);
+  border-radius: 0 8px 8px 0;
+}
+
+/* Testimonial quote - rewrite each quote completely */
+.testimonial-card .testimonial-quote {
+  font-size: 2rem;
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+}
+
+.testimonial-card .testimonial-quote i {
+  line-height: 1;
+}
+
+/* Testimonial author */
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.testimonial-author .author-name {
+  font-weight: 600;
+}
+
+.testimonial-author .author-role {
+  font-size: 0.875rem;
+  color: var(--muted-text);
+}
+
+/* =================================================
+   FOOTER
+   ================================================= */
+
+footer {
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 4rem 0 1rem;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+
+.footer-brand {
+  margin-bottom: 2rem;
+}
+
+.footer-brand p {
+  color: rgba(255,255,255,0.7);
+  margin-top: 1rem;
+}
+
+.social-links a {
+  margin-right: 1rem;
+  font-size: 1.25rem;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: var(--accent-color);
+}
+
+.footer-links h4 {
+  color: var(--white);
+  margin-bottom: 1.5rem;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+}
+
+.footer-links ul li {
+  margin-bottom: 0.75rem;
+}
+
+.footer-links a {
+  color: rgba(255,255,255,0.7);
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: var(--white);
+}
+
+.footer-contact p {
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: rgba(255,255,255,0.7);
+}
+
+.footer-bottom {
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  text-align: center;
+  color: rgba(255,255,255,0.5);
+  font-size: 0.875rem;
+}
+
+/* =================================================
+   MOBILE RESPONSIVE
+   ================================================= */
+
+@media (max-width: 992px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  
+  .about-stats {
+    justify-content: center;
+  }
+  
+  .footer-content {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+  
+  /* Mobile menu button - add HTML: <button class="mobile-nav-btn"><i class="fa-solid fa-bars"></i></button> */
+  .mobile-nav-btn {
+    display: block;
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+  
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero-content p {
+    font-size: 1rem;
+  }
+  
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .about-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .footer-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  
+  .footer-brand {
+    order: 2;
+  }
+  
+  .footer-links,
+  .footer-contact {
+    order: 3;
+    margin-top: 2rem;
+  }
+}
+
+/* =================================================
+   JAVASCRIPT INTERACTIONS
+   ================================================= */
+
+/* Template note: JavaScript interactions are generic patterns - customize as needed */
+<script src="scripts.js"></script>
+
+<script>
+  // Mobile Navigation Toggle
+  const mobileNavBtn = document.querySelector('.mobile-nav-btn');
+  const navLinks = document.querySelector('.nav-links');
+  
+  if (mobileNavBtn) {
+    mobileNavBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  }
+  
+  // Close mobile menu when clicking a link
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('active');
+    });
+  });
+  
+  // Sticky header shadow on scroll
+  const header = document.querySelector('.navbar');
+  let lastScroll = 0;
+  
+  window.addEventListener('scroll', () => {
+    const currentScroll = window.pageYOffset;
+    
+    if (currentScroll > lastScroll && currentScroll > 100) {
+      header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+    } else {
+      header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.05)';
+    }
+    
+    lastScroll = currentScroll;
+  });
+  
+  // Filter buttons for projects
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const projectCards = document.querySelectorAll('.project-card');
+  
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      
+      const filter = btn.getAttribute('data-filter');
+      
+      projectCards.forEach(card => {
+        const category = card.getAttribute('data-category');
+        
+        if (filter === 'all' || category === filter) {
+          card.style.display = 'block';
+          setTimeout(() => {
+            card.style.opacity = '1';
+            card.style.transform = 'scale(1)';
+          }, 100);
+        } else {
+          card.style.opacity = '0';
+          card.style.transform = 'scale(0.95)';
+          setTimeout(() => {
+            card.style.display = 'none';
+          }, 300);
+        }
+      });
+    });
+  });
+  
+  // Initialize filter to show all
+  document.querySelector('.filter-btn.active').click();
+  
+  // Reveal on scroll observer
+  const revealElements = document.querySelectorAll('.about-content > *, .service-card, .project-card, .testimonial-card');
+  
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  });
+  
+  revealElements.forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(30px)';
+    el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+    revealObserver.observe(el);
+  });
+</script>
+
+/* =================================================
+   LICENSE & COPYRIGHT NOTICE
+   ================================================= */
+
+.license-notice {
+  background: var(--light-bg);
+  padding: 2rem;
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.license-notice p {
+  font-size: 0.875rem;
+  color: var(--dark-text);
+  line-height: 1.6;
+}
+
+.license-notice a {
+  color: var(--primary-color);
+  word-break: break-all;
+}
+
+/* =================================================
+   TEMPLATE NOTES THROUGHOUT THIS FILE
+   =================================================
+
+   KEY COPYRIGHT AVOIDANCE GUIDELINES:
+
+   1. ALL TEXT CONTENT (headlines, paragraphs, button labels, etc.)
+      - Completely rewritten, do not keep original phrasing from Kvantis OÜ
+   
+   2. IMAGES
+      - ALL image URLs must be replaced with your own
+      - Do not use any screenshot or photo from the original website
+      - Use unsplash.com, pexels.com, or your own photography
+      - Include proper attribution if required
+
+   3. TRACKING & ANALYTICS ORIGINALLY PRESENT:
+      - Google Tag Manager: REMOVED (was: <script async src="...">)
+      - Facebook Pixel: REMOVED (was fbq('init', '...'))
+      - LinkedIn Insight: REMOVED (was linkedin_partner_id tracking)
+      - Clarity Analytics: REMOVED (was clarity.ms/tag script)
+      - Viggle Analytics: REMOVED (was commented VG_SCRIPT)
+      - These were removed for openness/privacy - replace with your own if needed
+
+   4. STRUCTURE & LAYOUT PATTERNS
+      - Grid structures, flexbox layouts, section ordering: FREE to use
+      - These are standard CSS techniques, not copyrightable
+      - BUT: Replace all text content, images, and colors
+
+   5. COLOR SCHEME
+      - CSS variables --primary-color, --secondary-color, etc.: FREE to modify
+      - Original color values inspired by Kvantis branding: customize completely
+
+   6. SCHEMA.ORG STRUCTURED DATA
+      - Original JSON-LD: MODIFIED extensively with placeholder data
+      - Organization name, services, contact info: All replaced
+      - Structure pattern: free to use, content: must modify
+
+   7. FONTS
+      - DM Sans & Merriweather from Google Fonts: SIL OFL license
+      - Free for commercial use, no attribution required
+      - Can swap for any other Google Fonts or web fonts
+
+   8. FONT AWESOME ICONS
+      - Version 6.4.0 from CDN: Check current license at fontawesome.com
+      - Free for personal/edu, commercial may need attribution
+      - Replace with box-drawings, Emoji, or open-source icon sets if unsure
+
+   8. METATAGS ORIGINALLY PRESENT:
+      - Original: Google Analytics (G-GBRRD0RX41), Facebook Pixel, LinkedIn,
+        Clarity, Viggle, Open Graph, Twitter Cards
+      - ALL REMOVED from this template for privacy/openness
+      - REPLACE with your own if needed, or leave minimal
+
+   9. CANONICAL & LANGUAGE LINKS
+      - Original: <link rel="canonical">, hreflang="et", hreflang="en"
+      - Template placeholders provided - customize with your own URLs
+      - Do not keep original domain names or language codes verbatim
+
+   10. SOCIAL MEDIA LINKS
+       - Original: LinkedIn, Instagram, Facebook, TikTok in footer
+       - Replace with YOUR company's social media profiles
+       - Do not keep original handles/vanity URLs
+
+=============================================== */

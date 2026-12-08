@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Open Design Template - Web Services</title>
+  <meta name="description" content="Free, open-source website template for web design and development services">
+  
+  <!-- Fonts - Open source licenses: DM Sans (SIL OFL), Merriweather (SIL OFL) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome - Free for personal/educational use (check commercial license if needed) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/min/fontawesome.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/min/solid.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/min/regular.min.css">
+  
+  <!-- Custom CSS - Open for modification and commercial use -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Google Tag Manager - REMOVED for privacy/openness -->
+  <!-- Originally: <script async src="https://www.googletagmanager.com/gtag/js?id=G-..."></script> -->
+  
+  <!-- Meta Pixel - REMOVED for privacy/openness -->
+  <!-- Originally: <script>...fbq('init', '...')...</script> -->
+  
+  <!-- LinkedIn Insight - REMOVED for privacy/openness -->
+  <!-- Originally: <script type="text/javascript">...(function(l)...</script> -->
+  
+  <!-- Facebook Pixel - REMOVED for privacy/openness -->
+  <!-- Originally: <noscript>...<img ... facebook.com/tr...></noscript> -->
+  
+  <!-- Clarity Analytics - REMOVED for privacy/openness -->
+  <!-- Originally: <script>(window, document, "clarity", "script", "wbknxxw2gv")...</script> -->
+  
+  <!-- Viggle Analytics - REMOVED for privacy/openness -->
+  <!-- Originally: <!-- VG_OVERLAY_CONTAINER -->...VG_SCRIPT... -->
+  
+  <!-- Canonical URL - using template default -->
+  <link rel="canonical" href="https://yourdomain.com">
+  
+  <!-- Alternate language versions - template placeholder -->
+  <link rel="alternate" hreflang="et" href="">
+  <link rel="alternate" hreflang="en" href="">
+  <link rel="alternate" hreflang="x-default" href="">
+  
+  <!-- Preload hero image - replace with your own optimized image -->
+  <link rel="preload" href="hero-bg.jpg" as="image" fetchpriority="high">
+  
+  <!-- Schema.org Structured Data - Open for modification -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://yourdomain.com/#organization",
+    "name": "Your Company Name",
+    "url": "https://yourdomain.com",
+    "logo": "https://yourdomain.com/logo.png",
+    "description": "We provide professional web design and development services.",
+    "telephone": "+1-555-0123",
+    "email": "info@yourdomain.com",
+    "areaServed": {
+      "@type": "Country",
+      "name": "Your Country"
+    },
+    "foundingDate": "2024",
+    "knowsAbout": [
+      "Web Development",
+      "Web Design",
+      "E-commerce Development",
+      "Custom Web Development",
+      "SEO Services",
+      "Website Optimization"
+    ],
+    "makesOffer": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "WordPress Website Creation"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Custom Web Development"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "E-store Creation"
+        }
+      }
+    ]
+  }
+  </script>
+  
+  <!-- Alternative Schema organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Open Design Template",
+    "url": "https://yourdomain.com",
+    "description": "Free, open-source website template for web design and development services",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Your Company Name"
+    }
+  }
+  </script>
+  
+  <style>
+    /* CSS Variables - Easy to customize, open for modification */
+    :root {
+      --primary-color: #2d5a27;
+      --secondary-color: #8b5a2b;
+      --accent-color: #d4a853;
+      --light-bg: #f9f6f2;
+      --white: #ffffff;
+      --dark-text: #333333;
+      --muted-text: #666666;
+      --border-color: #e0e0e0;
+    }
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    html {
+      scroll-behavior: smooth;
+    }
+    
+    body {
+      font-family: 'DM Sans', sans-serif;
+      line-height: 1.6;
+      color: var(--dark-text);
+      background-color: var(--white);
+      overflow-x: hidden;
+    }
+    
+    h1, h2, h3, h4, h5, h6 {
+      font-family: 'Merriweather', serif;
+      margin-top: 0;
+      margin-bottom: 1.5rem;
+      line-height: 1.3;
+    }
+    
+    p {
+      margin-bottom: 1.5rem;
+    }
+    
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: color 0.3s ease;
+    }
+    
+    ul {
+      list-style: none;
+    }
+    
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    
+    /* Template Notes - Copyright avoidance markers */
+    .template-note {
+      font-size: 0.75rem;
+      color: var(--muted-text);
+      font-style: italic;
+      margin: 1rem 0;
+      padding: 0.5rem 0.75rem;
+      background-color: rgba(45, 90, 39, 0.05);
+      border-left: 3px solid var(--primary-color);
+    }
+    
+    .template-note i {
+      color: var(--accent-color);
+      margin-right: 0.5rem;
+    }
+    
+    /* =================================================
+       HEADER & NAVIGATION
+       ================================================= */
+    
+    /* Original had: fixed navbar, logo with icon, nav links, CTA button */
+    /* Template note: Navigation structure is generic - replace logo/text with your brand */
+    
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background-color: var(--white);
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      padding: 1rem 0;
+    }
+    
+    .navbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    /* Template note: Logo placeholder - replace with your own branding, do not copy exact design */
+    .navbar .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--primary-color);
+    }
+    
+    .navbar .logo i {
+      color: var(--accent-color);
+    }
+    
+    /* Template note: Nav links - structure is standard, customize link text and URLs */
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+    }
+    
+    .nav-links a {
+      color: var(--dark-text);
+      font-weight: 600;
+      position: relative;
+    }
+    
+    .nav-links a:hover {
+      color: var(--primary-color);
+    }
+    
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -4px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background-color: var(--primary-color);
+      transition: width 0.3s ease;
+    }
+    
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+    
+    .btn {
+      display: inline-block;
+      padding: 0.8rem 1.8rem;
+      border-radius: 4px;
+      font-weight: 600;
+      text-align: center;
+      cursor: pointer;
+      border: none;
+      transition: all 0.3s ease;
+    }
+    
+    .btn-primary {
+      background-color: var(--primary-color);
+      color: var(--white);
+    }
+    
+    .btn-primary:hover {
+      background-color: #1e3d1a;
+      transform: translateY(-2px);
+    }
+    
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--primary-color);
+      border: 2px solid var(--primary-color);
+    }
+    
+    .btn-secondary:hover {
+      background-color: var(--primary-color);
+      color: var(--white);
+    }
+    
+    /* =================================================
+       HERO SECTION
+       ================================================= */
+    
+    /* Original hero had: background image, badge, headline, CTA buttons */
+    /* Template note: Hero content is placeholder - replace ALL text and images */
+    
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(rgba(45, 90, 39, 0.6), rgba(45, 90, 39, 0.6)), url('hero-bg.jpg') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      padding-top: 80px;
+    }
+    
+    .hero-content {
+      max-width: 800px;
+    }
+    
+    /* Template note: Badge text - customize completely, do not keep original phrasing */
+    .hero-badge {
+      display: inline-block;
+      padding: 0.5rem 1rem;
+      background-color: var(--accent-color);
+      color: var(--primary-color);
+      border-radius: 4px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+    }
+    
+    /* Template note: Main headline - rewrite completely, this is copyrighted content */
+    .hero-content h1 {
+      font-size: 4rem;
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--white);
+      margin-bottom: 1rem;
+    }
+    
+    /* Template note: Hero text paragraph - rewrite completely */
+    .hero-content p {
+      font-size: 1.25rem;
+      color: rgba(255,255,255,0.8);
+      margin-bottom: 2rem;
+    }
+    
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    
+    /* =================================================
+       ABOUT SECTION
+       ================================================= */
+    
+    .about {
+      padding: 6rem 0;
+      background-color: var(--light-bg);
+    }
+    
+    .about .section-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    
+    /* Template note: Section heading - customize, do not copy exact wording */
+    .about .section-header h2 {
+      font-size: 2.5rem;
+      color: var(--primary-color);
+      margin-bottom: 0.5rem;
+    }
+    
+    /* Template note: Section paragraph - rewrite completely */
+    .about .section-header p {
+      color: var(--muted-text);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    
+    .about-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+    
+    /* Template about text - customize freely */
+    .about-text h3 {
+      font-size: 1.75rem;
+      color: var(--primary-color);
+      margin-bottom: 1rem;
+    }
+    
+    .about-text p {
+      color: var(--muted-text);
+      margin-bottom: 1.5rem;
+    }
+    
+    /* Template stats - numbers are generic placeholders, feel free to change */
+    .about-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--primary-color);
+    }
+    
+    /* =================================================
+       SERVICES SECTION
+       ================================================= */
+    
+    .services {
+      padding: 6rem 0;
+    }
+    
+    .services .section-header {
+      text-align: center;
+      margin-bottom: 4rem;
+    }
+    
+    /* Template note: Services grid - customize service names and descriptions freely */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+    
+    .service-card {
+      padding: 2rem;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    }
+    
+    .service-card .service-icon {
+      width: 60px;
+      height: 60px;
+      background-color: var(--light-bg);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+    }
+    
+    /* Template note: Service icons - use Font Awesome or your own, do not copy exact icons from original */
+    .service-card .service-icon i {
+      font-size: 1.75rem;
+      color: var(--primary-color);
+    }
+    
+    .service-card h3 {
+      margin-bottom: 0.75rem;
+    }
+    
+    /* =================================================
+       PROJECTS/PORTFOLIO SECTION
+       ================================================= */
+    
+    .projects {
+      padding: 6rem 0;
+      background-color: var(--light-bg);
+    }
+    
+    .projects .section-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    
+    /* Projects filter - generic structure, customize filter labels */
+    .projects-filter {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin-bottom: 3rem;
+    }
+    
+    .filter-btn {
+      padding: 0.5rem 1rem;
+      background: transparent;
+      border: 1px solid var(--border-color);
+      border-radius: 4px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    
+    .filter-btn.active {
+      background-color: var(--primary-color);
+      color: var(--white);
+      border-color: var(--primary-color);
+    }
+    
+    .filter-btn:hover:not(.active) {
+      border-color: var(--primary-color);
+      color: var(--primary-color);
+    }
+    
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+    
+    .project-card {
+      background-color: var(--white);
+      border-radius: 8px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    }
+    
+    .project-card .project-image {
+      height: 250px;
+      background-color: var(--light-bg);
+    }
+    
+    /* Template note: Project images - replace ALL images, do not use original project screenshots */
+    .project-card .project-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    
+    .project-card .project-info {
+      padding: 1.5rem;
+    }
+    
+    .project-card .project-info h3 {
+      margin-bottom: 0.25rem;
+    }
+    
+    /* Template note: Project type labels - customize completely */
+    .project-card .project-type {
+      display: inline-block;
+      padding: 0.2rem 0.5rem;
+      background-color: var(--accent-color);
+      color: var(--primary-color);
+      border-radius: 4px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      margin-top: 0.5rem;
+    }
+    
+    /* =================================================
+       TESTIMONIALS SECTION
+       ================================================= */
+    
+    .testimonials {
+      padding: 6rem 0;
+    }
+    
+    .testimonials .section-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+    
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+    
+    .testimonial-card {
+      padding: 2rem;
+      border-left: 4px solid var(--primary-color);
+      background-color: var(--light-bg);
+      border-radius: 0 8px 8px 0;
+    }
+    
+    /* Template note: Testimonial text - rewrite each quote completely, these are original expressions */
+    .testimonial-card .testimonial-quote {
+      font-size: 2rem;
+      color: var(--primary-color);
+      margin-bottom: 1.5rem;
+    }
+    
+    .testimonial-card .testimonial-quote i {
+      line-height: 1;
+    }
+    
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    
+    .testimonial-author .author-name {
+      font-weight: 600;
+    }
+    
+    .testimonial-author .author-role {
+      font-size: 0.875rem;
+      color: var(--muted-text);
+    }
+    
+    /* =================================================
+       FOOTER
+       ================================================= */
+    
+    footer {
+      background-color: var(--primary-color);
+      color: var(--white);
+      padding: 4rem 0 1rem;
+    }
+    
+    .footer-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 3rem;
+      margin-bottom: 3rem;
+    }
+    
+    .footer-brand {
+      margin-bottom: 2rem;
+    }
+    
+    .footer-brand p {
+      color: rgba(255,255,255,0.7);
+      margin-top: 1rem;
+    }
+    
+    .social-links a {
+      margin-right: 1rem;
+      font-size: 1.25rem;
+      transition: color 0.3s ease;
+    }
+    
+    .social-links a:hover {
+      color: var(--accent-color);
+    }
+    
+    .footer-links h4 {
+      color: var(--white);
+      margin-bottom: 1.5rem;
+      font-size: 0.875rem;
+      text-transform: uppercase;
+    }
+    
+    .footer-links ul li {
+      margin-bottom: 0.75rem;
+    }
+    
+    .footer-links a {
+      color: rgba(255,255,255,0.7);
+      transition: color 0.3s ease;
+    }
+    
+    .footer-links a:hover {
+      color: var(--white);
+    }
+    
+    .footer-contact p {
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: rgba(255,255,255,0.7);
+    }
+    
+    .footer-bottom {
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      text-align: center;
+      color: rgba(255,255,255,0.5);
+      font-size: 0.875rem;
+    }
+    
+    /* =================================================
+       MOBILE RESPONSIVE
+       ================================================= */
+    
+    @media (max-width: 992px) {
+      .about-content {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+      
+      .about-stats {
+        justify-content: center;
+      }
+      
+      .footer-content {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      
+      .mobile-nav-btn {
+        display: block;
+        font-size: 1.5rem;
+        cursor: pointer;
+      }
+      
+      .hero-content h1 {
+        font-size: 2.5rem;
+      }
+      
+      .hero-content p {
+        font-size: 1rem;
+      }
+      
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      
+      .about-stats {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      
+      .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      
+      .footer-brand {
+        order: 2;
+      }
+      
+      .footer-links,
+      .footer-contact {
+        order: 3;
+        margin-top: 2rem;
+      }
+    }
+    
+    /* =================================================
+       JAVASCRIPT INTERACTIONS
+       ================================================= */
+    
+    <script src="scripts.js"></script>
+    
+    <script>
+      // Mobile Navigation Toggle
+      const mobileNavBtn = document.querySelector('.mobile-nav-btn');
+      const navLinks = document.querySelector('.nav-links');
+      
+      if (mobileNavBtn) {
+        mobileNavBtn.addEventListener('click', () => {
+          navLinks.classList.toggle('active');
+        });
+      }
+      
+      // Close mobile menu when clicking a link
+      document.querySelectorAll('.nav-links a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('active');
+        });
+      });
+      
+      // Sticky header shadow on scroll
+      const header = document.querySelector('.navbar');
+      let lastScroll = 0;
+      
+      window.addEventListener('scroll', () => {
+        const currentScroll = window.pageYOffset;
+        
+        if (currentScroll > lastScroll && currentScroll > 100) {
+          header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+        } else {
+          header.style.boxShadow = '0 2px 10px rgba(0,0,0,0.05)';
+        }
+        
+        lastScroll = currentScroll;
+      });
+      
+      // Filter buttons for projects
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const projectCards = document.querySelectorAll('.project-card');
+      
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterBtns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          
+          const filter = btn.getAttribute('data-filter');
+          
+          projectCards.forEach(card => {
+            const category = card.getAttribute('data-category');
+            
+            if (filter === 'all' || category === filter) {
+              card.style.display = 'block';
+              setTimeout(() => {
+                card.style.opacity = '1';
+                card.style.transform = 'scale(1)';
+              }, 100);
+            } else {
+              card.style.opacity = '0';
+              card.style.transform = 'scale(0.95)';
+              setTimeout(() => {
+                card.style.display = 'none';
+              }, 300);
+            }
+          });
+        });
+      });
+      
+      // Initialize filter to show all
+      document.querySelector('.filter-btn.active').click();
+      
+      // Reveal on scroll observer
+      const revealElements = document.querySelectorAll('.about-content > *, .service-card, .project-card, .testimonial-card');
+      
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      });
+      
+      revealElements.forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(30px)';
+        el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        revealObserver.observe(el);
+      });
+    </script>
+    
+    <!-- =================================================
+       COPYRIGHT & LICENSE NOTES
+       ================================================= -->
+    
+    <div style="background: var(--light-bg); padding: 2rem; text-align: center; margin-top: 3rem;">
+      <p><strong>TEMPLATE LICENSE & COPYRIGHT NOTICE</strong></p>
+      <p>
+        This template is provided under the <strong>MIT License</strong>.<br>
+        <br>
+        <strong>Free to use for:</strong> Personal projects, commercial projects, education, nonprofit<br>
+        <strong>Not allowed:</strong> Resell as-is, claim original authorship, remove this license notice<br>
+        <br>
+        <strong>Third-party components:</strong><br>
+        • Font Awesome: Check https://fontawesome.com/license for commercial use<br>
+        • Google Fonts (DM Sans, Merriweather): SIL OFL - free for commercial use no attribution required<br>
+        • Font Awesome icons: Replace with open-source alternatives if needed<br>
+        • All images must be original or from unsplash.com/pexels.com with proper attribution<br>
+        • Schema.org structured data: Modify freely for your own organization<br>
+        • CSS framework: This is a starting template, customize extensively<br>
+        <br>
+        <strong>Original design inspiration:</strong> Based on public web design patterns and Kvantis OÜ website structure<br>
+        for educational template creation purposes. All content replaced with placeholder text.<br>
+        <br>
+        <a href="LICENSE.md" style="color: var(--primary-color);">View full license terms</a>
+      </p>
+    </div>
+  </body>
+</html>
