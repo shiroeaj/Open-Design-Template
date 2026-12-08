@@ -45,8 +45,7 @@
   <link rel="alternate" hreflang="en" href="">
   <link rel="alternate" hreflang="x-default" href="">
   
-  <!-- Preload hero image - replace with your own optimized image -->
-  <link rel="preload" href="hero-bg.jpg" as="image" fetchpriority="high">
+  
   
   <!-- Schema.org Structured Data - Open for modification -->
   <script type="application/ld+json">
@@ -304,7 +303,7 @@
     
     .hero {
       min-height: 100vh;
-      background: linear-gradient(rgba(45, 90, 39, 0.6), rgba(45, 90, 39, 0.6)), url('hero-bg.jpg') center/cover no-repeat;
+      background: var(--primary-color);
       display: flex;
       align-items: center;
       padding-top: 80px;
