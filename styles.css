@@ -173,7 +173,7 @@ img {
 
 .hero {
   min-height: 100vh;
-  background: var(--primary-color);
+  background: linear-gradient(rgba(45, 90, 39, 0.6), rgba(45, 90, 39, 0.6)), url('https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=1920&q=80') center/cover no-repeat;
   display: flex;
   align-items: center;
   padding-top: 80px;
@@ -260,6 +260,18 @@ img {
 .about-text p {
   color: var(--muted-text);
   margin-bottom: 1.5rem;
+}
+
+/* About me image */
+.about-img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  object-fit: cover;
+  margin: 0 auto;
+  display: block;
 }
 
 /* Stats grid */
@@ -626,6 +638,33 @@ footer {
 .license-notice a {
   color: var(--primary-color);
   word-break: break-all;
+}
+
+/* =================================================
+   IMAGE ATTRIBUTION
+   ================================================= */
+
+.image-attribution {
+  font-size: 0.75rem;
+  color: var(--muted-text);
+  background-color: var(--light-bg);
+  padding: 1.5rem;
+  border-top: 1px solid var(--border-color);
+  margin-top: 3rem;
+}
+
+.image-attribution p {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.image-attribution strong {
+  color: var(--dark-text);
+}
+
+.image-attribution a {
+  color: var(--primary-color);
+  text-decoration: underline;
 }
 
 /* =================================================

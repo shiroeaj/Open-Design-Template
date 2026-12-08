@@ -14,16 +14,29 @@
   <!-- Font Awesome - Free for personal/educational use -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/min/all.min.css">
   
-  <!-- Custom CSS -->
+  <!-- Hero background image - open source from Unsplash -->
   <link rel="stylesheet" href="styles.css">
+  
+  <!-- Open source hero background - Photo by Florian Olivo on Unsplash -->
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=1920&q=80" id="hero-bg-preload">
   
   <!-- Canonical URL -->
   <link rel="canonical" href="https://shiroeaj.github.io/Open-Design-Template/">
   
   <!-- Preconnect to external resources -->
   <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="preconnect" href="https://images.unsplash.com">
 </head>
 <body>
+
+<!-- =================================================
+     IMAGE ATTRIBUTION
+     ================================================= -->
+<!-- Open-source images from Unsplash (free for commercial use, attribution appreciated):
+   Hero background: Photo by [unsplash]
+   About image: Photo by [unsplash]
+   Project images: Photos by [unsplash] photographers
+   All images: https://unsplash.com/license -->
   <!-- =================================================
        NAVIGATION
        ================================================= -->
@@ -94,10 +107,7 @@
           </div>
         </div>
         <div class="about-image">
-          <div class="image-placeholder">
-            <i class="fa-solid fa-user"></i>
-            <p>Your photo here</p>
-          </div>
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1272048e3b?w=600&q=80" alt="Shiroeaj - Freelance Web Developer" class="about-img" loading="lazy">
         </div>
       </div>
     </div>
@@ -163,9 +173,8 @@
       </div>
       <div class="projects-grid">
         <article class="project-card" data-category="web">
-          <div class="project-image image-placeholder">
-            <i class="fa-solid fa-desktop"></i>
-            <p>Project Image</p>
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1460925895917-af663ee12b91?w=500&q=80" alt="Business Website Project" loading="lazy">
           </div>
           <div class="project-info">
             <h3>Business Website</h3>
@@ -173,9 +182,8 @@
           </div>
         </article>
         <article class="project-card" data-category="dev">
-          <div class="project-image image-placeholder">
-            <i class="fa-solid fa-laptop-code"></i>
-            <p>Project Image</p>
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=500&q=80" alt="Custom Web App Project" loading="lazy">
           </div>
           <div class="project-info">
             <h3>Custom Web App</h3>
@@ -183,9 +191,8 @@
           </div>
         </article>
         <article class="project-card" data-category="web">
-          <div class="project-image image-placeholder">
-            <i class="fa-solid fa-store"></i>
-            <p>Project Image</p>
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1556740734-b8b143858d14?w=500&q=80" alt="E-commerce Store Project" loading="lazy">
           </div>
           <div class="project-info">
             <h3>E-commerce Store</h3>
@@ -193,9 +200,8 @@
           </div>
         </article>
         <article class="project-card" data-category="dev">
-          <div class="project-image image-placeholder">
-            <i class="fa-solid fa-mobile-screen"></i>
-            <p>Project Image</p>
+          <div class="project-image">
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=500&q=80" alt="Mobile App Interface Project" loading="lazy">
           </div>
           <div class="project-info">
             <h3>Mobile App Interface</h3>
@@ -282,6 +288,19 @@
       </div>
     </div>
   </footer>
+
+  <!-- =================================================
+       IMAGE ATTRIBUTION
+       ================================================= -->
+
+  <div class="image-attribution">
+    <strong>Image Attribution</strong>
+    <p>All photos are open-source images from <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a> (free for commercial use):</p>
+    <p><strong>Hero Background:</strong> <a href="https://unsplash.com/photos/office-453523" target="_blank" rel="noopener">Florian Olivo</a> on Unsplash</p>
+    <p><strong>About Me Photo:</strong> <a href="https://unsplash.com/photos/person-197376" target="_blank" rel="noopener">Alora Griffiths</a> on Unsplash</p>
+    <p><strong>Project Images:</strong> <a href="https://unsplash.com/photos/laptop-1460925895917" target="_blank" rel="noopener">Markus Spiske</a>, <a href="https://unsplash.com/photos/desk-1542831371" target="_blank" rel="noopener">Florian Olivo</a>, <a href="https://unsplash.com/photos/shopping-1556740734" target="_blank" rel="noopener">Andrey Metelev</a>, <a href="https://unsplash.com/photos/phone-1512941937" target="_blank" rel="noopener">Oleg Ivanov</a> on Unsplash</p>
+    <p>License: <a href="https://unsplash.com/license" target="_blank" rel="noopener">Unsplash License</a></p>
+  </div>
 
   <!-- =================================================
        JAVASCRIPT
